@@ -1,8 +1,8 @@
 ## Hi there, I'm Ioan-Paul Vonica! 👋
 
-### 🎓 Computer Engineering Student | ☁️ Software & DevOps Engineer
+### 🎓 Computer Engineering Graduate | ☁️ Software & DevOps Engineer
 
-I am a final-year **Computer Engineering student** at the Technical University of Cluj-Napoca (Class of 2026) and a **Software Engineering Intern** at **Flutter UK & Ireland (Betfair Romania Development)**.
+I graduated in **Computer Engineering** from the Technical University of Cluj-Napoca (**Class of 2026**) and I am a **Software Engineering Intern** at **Flutter UK & Ireland (Betfair Romania Development)**.
 
 I specialize in designing resilient **backend systems** and **distributed architectures**. My passion lies in bridging the gap between low-level system operations and scalable, user-centric applications, whether through **Java Spring Boot microservices**, **Event Streaming**, or **Cloud Infrastructure**.
 
@@ -12,10 +12,10 @@ I specialize in designing resilient **backend systems** and **distributed archit
 
 | **Domain** | **Technologies** |
 | :--- | :--- |
-| **Languages** | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![SQL](https://img.shields.io/badge/sql-%23003B57.svg?style=flat&logo=postgresql&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) |
-| **Frameworks** | ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=flat&logo=spring&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![JUnit5](https://img.shields.io/badge/JUnit5-25A162?style=flat&logo=junit5&logoColor=white) |
-| **Infrastructure & Tools** | ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat&logo=docker&logoColor=white) ![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat&logo=apachekafka&logoColor=white) ![RabbitMQ](https://img.shields.io/badge/Rabbitmq-FF6600?style=flat&logo=rabbitmq&logoColor=white) ![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat&logo=splunk&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat&logo=Prometheus&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=github-actions&logoColor=white) |
-| **Concepts** | `Microservices` `Hexagonal Architecture` `CI/CD` `Concurrency` `Event Streaming` `Skill Graph Inference` |
+| **Languages** | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white) ![SQL](https://img.shields.io/badge/sql-%23003B57.svg?style=flat&logo=postgresql&logoColor=white) |
+| **Frameworks & Testing** | ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white) ![JUnit5](https://img.shields.io/badge/JUnit5-25A162?style=flat&logo=junit5&logoColor=white) ![Mockito](https://img.shields.io/badge/Mockito-78A641?style=flat) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) |
+| **Tools & Platforms** | ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat&logo=apachemaven&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white) ![Traefik](https://img.shields.io/badge/Traefik-24A1C1?style=flat&logo=traefikmesh&logoColor=white) ![NGINX](https://img.shields.io/badge/nginx-%23009639.svg?style=flat&logo=nginx&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat&logo=Prometheus&logoColor=white) ![AMQP](https://img.shields.io/badge/AMQP-444444?style=flat) ![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat&logo=apachekafka&logoColor=white) ![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat&logo=splunk&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white) |
+| **Concepts** | `Microservices` `Hexagonal Architecture` `CI/CD` `Concurrency` `Event Streaming` `Distributed Systems` |
 
 ---
 
@@ -33,8 +33,8 @@ I am currently developing my Bachelor's thesis, a **Full Stack CV & Job Manageme
 ### 🚀 Professional Experience
 
 **Software Engineering Intern @ Flutter UK & Ireland (Betfair Romania Development)** *(Mar 2026 - Present)*
-* **Observability:** Migrating operational dashboards and metric visualizations from Grafana to **Splunk**, centralizing system monitoring workflows.
-* **Event-Driven Architecture:** Actively developing capabilities in event streaming with **Apache Kafka** and Java Concurrency to support high-performance, real-time backend systems.
+* **Account Migration Service:** Developed a high-throughput migration service using **Java**, **Spring**, and **Elasticsearch**, supporting the migration of **1M+ user accounts** with **55 ms** average processing latency per account.
+* **Performance & Observability:** Reduced request volume by **67%** through consolidated reads and bulk writes, and added **Splunk** monitoring for migration events, failures, latency, and throughput.
 
 **DevOps Engineering Intern @ BMW TechWorks Romania** *(Dec 2025 - Feb 2026)*
 * **Automation:** Automated the Maven build and **Docker** containerization of layered applications.
