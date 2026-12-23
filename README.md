@@ -16,6 +16,7 @@ I specialize in designing resilient **backend systems** and **distributed archit
 | **Frameworks & Testing** | ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white) ![JUnit5](https://img.shields.io/badge/JUnit5-25A162?style=flat&logo=junit5&logoColor=white) ![Mockito](https://img.shields.io/badge/Mockito-78A641?style=flat) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) |
 | **Tools & Platforms** | ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat&logo=apachemaven&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white) ![Traefik](https://img.shields.io/badge/Traefik-24A1C1?style=flat&logo=traefikmesh&logoColor=white) ![NGINX](https://img.shields.io/badge/nginx-%23009639.svg?style=flat&logo=nginx&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat&logo=Prometheus&logoColor=white) ![AMQP](https://img.shields.io/badge/AMQP-444444?style=flat) ![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat&logo=apachekafka&logoColor=white) ![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat&logo=splunk&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white) |
 | **Concepts** | `Microservices` `Hexagonal Architecture` `CI/CD` `Concurrency` `Event Streaming` `Distributed Systems` |
+| **Additional CV Skills** | TypeScript, AWS CloudWatch, CloudFormation, CDK, Lambda, SQS, S3, CloudFront, Route 53, pgvector |
 
 ---
 
@@ -31,6 +32,12 @@ I am currently developing my Bachelor's thesis, a **Full Stack CV & Job Manageme
 ---
 
 ### 🚀 Professional Experience
+
+**Software Development Engineer @ Amazon** *(Nov 2026 - Present)*
+* Migrated alerting for Amazon Privacy services (GDPR data access and deletion) to AWS CloudWatch, organizing 30 alarms by service into two composite alarms with full coverage and one clear ticket for each.
+* Designed an AWS CDK deployment-gate step that blocks progression if any of 12 batch-job, Lambda, or SQS alarms fires.
+* Rolled out 28 updated alarms to seven multi-region deployments in three phases, creating each new alarm before removing the old one to keep monitoring live.
+* Retired 12 legacy infrastructure stacks with dry-run previews, required manual confirmation, and safeguards against accidental production deletion.
 
 **Software Engineering Intern @ Flutter UK & Ireland (Betfair Romania Development)** *(Mar 2026 - Present)*
 * **Account Migration Service:** Developed a high-throughput migration service using **Java**, **Spring**, and **Elasticsearch**, supporting the migration of **1M+ user accounts** with **55 ms** average processing latency per account.
@@ -65,10 +72,24 @@ I am currently developing my Bachelor's thesis, a **Full Stack CV & Job Manageme
 - **Performance:** Implemented `ExecutorService`, `BlockingQueue`, and `CountDownLatch` primitives to ensure safe multi-threaded execution.
 - **Metrics:** Achieved measurable reductions in average wait time compared to naive FIFO implementations.
 
+#### Resume Matching Platform
+*Java, PostgreSQL (pgvector), React*
+- Built a semantic search engine that queries pgvector cosine-similarity indexes over multi-section document embeddings to evaluate candidate profiles and rank them against each job.
+
 #### 🔗 [Volunteer ID - Soul-Bound Token System](https://github.com/DarkMysterio/blockchainacademia2025)
 *A decentralized volunteer recognition system built on Ethereum.*
 - **Stack:** Solidity, React, Hardhat, IPFS, OpenZeppelin.
 - **Innovation:** Issues non-transferable "Soul-Bound" tokens (SBTs) to volunteers for immutable proof of work with GDPR-compliant off-chain data.
+
+---
+
+### 🎓 Education & Certifications
+
+**Technical University of Cluj-Napoca** | Bachelor’s Degree in Computer Engineering *(Sep 2022 – Jul 2026)*
+Coursework: Data Structures & Algorithms, Distributed Systems, Operating Systems, Databases, Computer Networks
+
+- AWS Certified Developer – Associate
+- Cambridge English: C1 Advanced (CAE)
 
 ---
 
